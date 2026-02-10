@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tito Armando Velasco | Independent Public Sector & PFM Advisor</title>
+  <meta name="description" content="Independent advisor on public financial management, public investment, and climate-related fiscal reform." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#111827;      /* slate-900 */
+      --muted:#4b5563;     /* slate-600 */
+      --hair:#e5e7eb;      /* slate-200 */
+      --accent:#0f3d91;    /* restrained UK-ish blue */
+      --max: 920px;
+      --radius: 10px;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family:var(--sans);
+      line-height:1.55;
+    }
+    a{color:var(--accent); text-decoration: none}
+    a:hover{text-decoration: underline}
+    .wrap{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:32px 18px 64px;
+    }
+    header{
+      border-bottom:1px solid var(--hair);
+      padding:10px 0 0;
+      margin-bottom:28px;
+    }
+    .topbar{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:14px;
+      padding-bottom:16px;
+    }
+    .nameblock{
+      display:flex; flex-direction:column; gap:4px;
+    }
+    .name{
+      font-family:var(--serif);
+      font-size:28px;
+      letter-spacing:.2px;
+      margin:0;
+      font-weight:600;
+    }
+    .role{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    nav{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 14px;
+      justify-content:flex-end;
+      padding-bottom:4px;
+    }
+    nav a{
+      font-size:14px;
+      color:var(--text);
+      text-decoration:none;
+      padding:6px 0;
+      border-bottom:2px solid transparent;
+    }
+    nav a:hover{border-bottom-color:var(--hair); text-decoration:none}
+
+    main{display:block}
+    section{padding:22px 0; border-bottom:1px solid var(--hair)}
+    section:last-of-type{border-bottom:none}
+    .kicker{
+      font-size:12px;
+      text-transform:uppercase;
+      letter-spacing:.08em;
+      color:var(--muted);
+      margin:0 0 8px;
+    }
+    h2{
+      font-family:var(--serif);
+      font-size:20px;
+      margin:0 0 10px;
+      font-weight:600;
+    }
+    .lead{
+      font-size:17px;
+      margin:0 0 12px;
+    }
+    .muted{color:var(--muted)}
+    .twocol{
+      display:grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap:18px;
+      align-items:start;
+    }
+    @media (max-width: 820px){
+      .topbar{align-items:flex-start; flex-direction:column}
+      nav{justify-content:flex-start}
+      .twocol{grid-template-columns:1fr}
+    }
+    ul{margin:10px 0 0; padding-left:18px}
+    li{margin:8px 0}
+    .card{
+      border:1px solid var(--hair);
+      border-radius:var(--radius);
+      padding:14px 14px 12px;
+      background:#fff;
+    }
+    .listgrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      margin-top:10px;
+    }
+    @media (max-width: 820px){
+      .listgrid{grid-template-columns:1fr}
+    }
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 14px;
+      margin-top:10px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .hrtight{margin:10px 0 0}
+    .btnrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .btn{
+      display:inline-block;
+      border:1px solid var(--hair);
+      padding:9px 12px;
+      border-radius:999px;
+      font-size:14px;
+      color:var(--text);
+      text-decoration:none;
+      background:#fff;
+    }
+    .btn:hover{border-color:#cbd5e1; text-decoration:none}
+    .btn.primary{
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    footer{
+      margin-top:28px;
+      padding-top:14px;
+      border-top:1px solid var(--hair);
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:space-between;
+    }
+    .sr-only{
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+      overflow:hidden; clip:rect(0,0,0,0); border:0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap" id="top">
+    <header>
+      <div class="topbar">
+        <div class="nameblock">
+          <h1 class="name">Tito Armando Velasco</h1>
+          <p class="role">Independent advisor — Public Financial Management (PFM), Public Investment, Climate-related Fiscal Reform</p>
+        </div>
+
+        <nav aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#experience">Experience</a>
+          <a href="#insights">Insights</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="kicker">Overview</p>
+        <h2>Independent advice for governments and development partners</h2>
+
+        <div class="twocol">
+          <div>
+            <p class="lead">
+              I support senior decision-makers on the design and implementation of public financial management reforms,
+              public investment decision-making, and the integration of climate objectives into fiscal and budgetary frameworks.
+            </p>
+            <p class="muted">
+              My work focuses on practical institutional arrangements, delivery support, and capacity transfer—helping teams move from
+              diagnostics and plans to implementable tools, routines, and governance.
+            </p>
+
+            <div class="btnrow" aria-label="Key links">
+              <!-- Replace # with your real links -->
+              <a class="btn primary" href="#contact">Get in touch</a>
+              <a class="btn" href="YOUR_CV_PDF_LINK_HERE" target="_blank" rel="noopener">Download CV</a>
+              <a class="btn" href="YOUR_LINKEDIN_URL_HERE" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <aside class="card">
+            <p class="kicker">At a glance</p>
+            <ul>
+              <li>PFM and macro-fiscal frameworks</li>
+              <li>Public investment management (PIM)</li>
+              <li>Green PFM: climate budgeting, tagging, and MRV</li>
+              <li>Results-based management (MEL) and delivery support</li>
+            </ul>
+            <div class="meta">
+              <span><strong>Base:</strong> La Paz (remote/international)</span>
+              <span><strong>Languages:</strong> Spanish, English, Portuguese (and others)</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services">
+        <p class="kicker">Services</p>
+        <h2>What I advise on</h2>
+
+        <div class="listgrid">
+          <div class="card">
+            <h3 class="sr-only">PFM and fiscal governance</h3>
+            <p><strong>PFM and fiscal governance</strong></p>
+            <ul>
+              <li>Diagnostics and reform roadmaps (budget, treasury, fiscal frameworks).</li>
+              <li>Institutional roles, decision rights, and accountability arrangements.</li>
+              <li>Budget credibility, execution controls, and performance-informed budgeting.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="sr-only">Public investment management</h3>
+            <p><strong>Public investment management (PIM)</strong></p>
+            <ul>
+              <li>Project appraisal, selection criteria, and pipeline governance.</li>
+              <li>Portfolio management (not only individual projects).</li>
+              <li>Ex post reviews and feedback loops into policy and budgeting.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="sr-only">Green PFM and climate finance</h3>
+            <p><strong>Green PFM and climate finance</strong></p>
+            <ul>
+              <li>Climate budget tagging and green budget statements.</li>
+              <li>MRV arrangements for climate-related expenditure and results.</li>
+              <li>Alignment of budget and investment portfolios with climate objectives.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="sr-only">MEL and delivery support</h3>
+            <p><strong>MEL and delivery support</strong></p>
+            <ul>
+              <li>Results frameworks, indicators, dashboards, and verification protocols.</li>
+              <li>Delivery routines: prioritisation, cadence, problem-solving, escalation.</li>
+              <li>Capacity building and facilitation (workshops and coaching).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience">
+        <p class="kicker">Experience</p>
+        <h2>Selected experience (illustrative)</h2>
+        <p class="muted">
+          Replace the bullets below with your most credible signals: roles, clients, and outcomes (preferably with numbers).
+        </p>
+
+        <ul>
+          <li>Senior government role in public investment and external financing (Bolivia).</li>
+          <li>Advisory work for development partners and consulting firms on PFM/PIM and climate finance tools.</li>
+          <li>Design and facilitation of capacity-building programmes, including Green PFM instruments and implementation support.</li>
+        </ul>
+
+        <p class="muted hrtight">
+          <strong>Typical deliverables:</strong> diagnostics, reform options notes, implementation roadmaps, governance arrangements,
+          guidance/toolkits, training materials, and facilitation outputs.
+        </p>
+      </section>
+
+      <!-- INSIGHTS -->
+      <section id="insights">
+        <p class="kicker">Insights</p>
+        <h2>Selected writing and public work</h2>
+        <p class="muted">Curated, not exhaustive. Link to LinkedIn newsletter posts, op-eds, or downloadable briefs.</p>
+
+        <div class="listgrid">
+          <article class="card">
+            <p><strong>Inside Public Management & Reform</strong></p>
+            <p class="muted">LinkedIn newsletter on public management reform, PFM, and delivery.</p>
+            <p><a href="YOUR_NEWSLETTER_LINK_HERE" target="_blank" rel="noopener">View newsletter</a></p>
+          </article>
+
+          <article class="card">
+            <p><strong>Article / Brief title</strong></p>
+            <p class="muted">One-line description (topic, audience, and relevance).</p>
+            <p><a href="YOUR_ARTICLE_LINK_1_HERE" target="_blank" rel="noopener">Read</a></p>
+          </article>
+
+          <article class="card">
+            <p><strong>Article / Brief title</strong></p>
+            <p class="muted">One-line description (topic, audience, and relevance).</p>
+            <p><a href="YOUR_ARTICLE_LINK_2_HERE" target="_blank" rel="noopener">Read</a></p>
+          </article>
+
+          <article class="card">
+            <p><strong>Article / Brief title</strong></p>
+            <p class="muted">One-line description (topic, audience, and relevance).</p>
+            <p><a href="YOUR_ARTICLE_LINK_3_HERE" target="_blank" rel="noopener">Read</a></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <p class="kicker">Contact</p>
+        <h2>How to reach me</h2>
+        <p class="muted">Email and LinkedIn are usually sufficient. (A form can be added later if needed.)</p>
+
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:YOUR_EMAIL_HERE">YOUR_EMAIL_HERE</a></li>
+          <li><strong>LinkedIn:</strong> <a href="YOUR_LINKEDIN_URL_HERE" target="_blank" rel="noopener">YOUR_LINKEDIN_URL_HERE</a></li>
+          <li><strong>CV:</strong> <a href="YOUR_CV_PDF_LINK_HERE" target="_blank" rel="noopener">Download PDF</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="y"></span> Tito Armando Velasco</div>
+      <div class="muted">Independent advisor — PFM • Public Investment • Green PFM • Delivery</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
